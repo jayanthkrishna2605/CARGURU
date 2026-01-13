@@ -79,7 +79,7 @@ DATABASES = {
          'ENGINE': 'django.db.backends.mysql',  
         'NAME': 'djangopro',  
         'USER':'root',  
-        'PASSWORD':'Pinku@2001',  
+        'PASSWORD':'******',  
         'HOST':'localhost',  
         'PORT':'3306'
     }
@@ -137,5 +137,5 @@ MEDIA_ROOT=os.path.join(BASE_DIR,'media/')
 EMAIL_USE_TLS = True
 EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_PORT = 587
-EMAIL_HOST_USER = 'pinkuchigurupati@gmail.com'
-EMAIL_HOST_PASSWORD = 'sjlsxnxjwliswuim'
+EMAIL_HOST_USER = '*********'
+EMAIL_HOST_PASSWORD = '**********'

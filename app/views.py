@@ -178,7 +178,7 @@ def confirmcar1(request):
 
 def sendmail(request):
     subject="mail vachindhi"
-    email='pinkuchigurupati@gmail.com'
+    email='*************'
     email=EmailMessage(subject,"All The Best",to=[email])  #to will take list of email IDs
     email.send()
     return HttpResponse("Success")
